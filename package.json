@@ -1,0 +1,1 @@
+{"name":"motobond-inventory-v2","private":true,"scripts":{"build":"npm --prefix client install && npm --prefix client run build && npm --prefix server install","start":"node server/server.js"}}
